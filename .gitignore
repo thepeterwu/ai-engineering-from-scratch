@@ -45,6 +45,8 @@ Thumbs.db
 *.log
 
 data/
+data/*.parquet
+data/*.csv
 models/
 checkpoints/
 wandb/
